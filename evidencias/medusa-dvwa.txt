@@ -1,0 +1,4 @@
+[LAB-SIMULATION] Module: web-form | Endpoint: /dvwa/vulnerabilities/brute/
+Denied signal: "Username and/or password incorrect."
+Session cookie: [REDACTED]
+Outcome: Lack of throttling/lockout allows automated credential testing.
