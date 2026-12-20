@@ -1,0 +1,4 @@
+[LAB-SIMULATION] Module: smbnt | Target: 192.168.56.101:445
+Enumeration: Account discovery enabled on lab target.
+Spray profile: Low password count across candidate accounts.
+Outcome: Highlights need for network segmentation, MFA, and lockout policies.
