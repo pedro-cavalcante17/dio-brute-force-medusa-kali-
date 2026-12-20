@@ -1,0 +1,4 @@
+[LAB-SIMULATION] Module: ftp | Target: 192.168.56.101:21
+Attempt summary: wordlist entries tested with rate control.
+Result: Authentication weakness observed when weak/default credentials are permitted.
+Note: Raw session transcripts and sensitive tokens omitted.
